@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-05",
+  "sport": "mma",
+  "generatedAt": "2026-12-05T19:06:59",
+  "fights": [
+    {
+      "gameId": "401937586",
+      "away": "Bryczek",
+      "home": "Daniyalbekov",
+      "moneyline": {
+        "pick": "Robert Bryczek",
+        "modelProb": 0.5021,
+        "tier": "Pass",
+        "evPct": null,
+        "price": null
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.5901
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.5901
+      }
+    },
+    {
+      "gameId": "401933603",
+      "away": "Park",
+      "home": "Tulio",
+      "moneyline": {
+        "pick": "Marco Tulio",
+        "modelProb": 0.6194,
+        "tier": "Lean",
+        "evPct": null,
+        "price": null
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.5487
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.5487
+      }
+    },
+    {
+      "gameId": "401933604",
+      "away": "Osmanli",
+      "home": "Andrusca",
+      "moneyline": {
+        "pick": "Pavel Andrusca",
+        "modelProb": 0.6774,
+        "tier": "Lean",
+        "evPct": null,
+        "price": null
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.4469
+      },
+      "distance": {
+        "side": "under",
+        "modelProb": 0.5531
+      }
+    },
+    {
+      "gameId": "401933601",
+      "away": "Silva",
+      "home": "Filho",
+      "moneyline": {
+        "pick": "Jafel Filho",
+        "modelProb": 0.5678,
+        "tier": "Pass",
+        "evPct": null,
+        "price": null
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.3958
+      },
+      "distance": {
+        "side": "under",
+        "modelProb": 0.6042
+      }
+    },
+    {
+      "gameId": "401933605",
+      "away": "Duclos",
+      "home": "Rodrigues",
+      "moneyline": {
+        "pick": "Matthieu Letho Duclos",
+        "modelProb": 0.5741,
+        "tier": "Pass",
+        "evPct": null,
+        "price": null
+      },
+      "method": {
+        "pick": "ko",
+        "modelProb": 0.583
+      },
+      "distance": {
+        "side": "under",
+        "modelProb": 0.7491
+      }
+    },
+    {
+      "gameId": "401936473",
+      "away": "R\u0119becki",
+      "home": "Brener",
+      "moneyline": {
+        "pick": "Mateusz R\u0119becki",
+        "modelProb": 0.5362,
+        "tier": "Pass",
+        "evPct": null,
+        "price": null
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.5114
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.5114
+      }
+    },
+    {
+      "gameId": "401933606",
+      "away": "Hussein",
+      "home": "Sosa",
+      "moneyline": {
+        "pick": "Abdul Hussein",
+        "modelProb": 0.5547,
+        "tier": "Pass",
+        "evPct": null,
+        "price": null
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.5036
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.5036
+      }
+    },
+    {
+      "gameId": "401933602",
+      "away": "Satybaldiev",
+      "home": "Gnizditskiy",
+      "moneyline": {
+        "pick": "Ivan Gnizditskiy",
+        "modelProb": 0.5017,
+        "tier": "Pass",
+        "evPct": null,
+        "price": null
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.5134
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.5134
+      }
+    },
+    {
+      "gameId": "401933600",
+      "away": "Cutelaba",
+      "home": "Tuchalov",
+      "moneyline": {
+        "pick": "Magomed Tuchalov",
+        "modelProb": 0.5458,
+        "tier": "Pass",
+        "evPct": null,
+        "price": null
+      },
+      "method": {
+        "pick": "ko",
+        "modelProb": 0.4751
+      },
+      "distance": {
+        "side": "under",
+        "modelProb": 0.7097
+      }
+    },
+    {
+      "gameId": "401933599",
+      "away": "Santos",
+      "home": "Abdullaev",
+      "moneyline": {
+        "pick": "Mairon Santos",
+        "modelProb": 0.7026,
+        "tier": "Strong",
+        "evPct": null,
+        "price": null
+      },
+      "method": {
+        "pick": "ko",
+        "modelProb": 0.4677
+      },
+      "distance": {
+        "side": "under",
+        "modelProb": 0.6423
+      }
+    },
+    {
+      "gameId": "401933598",
+      "away": "Chokheli",
+      "home": "Dulatov",
+      "moneyline": {
+        "pick": "Levan Chokheli",
+        "modelProb": 0.5181,
+        "tier": "Pass",
+        "evPct": 28.49,
+        "price": 148
+      },
+      "method": {
+        "pick": "ko",
+        "modelProb": 0.5402
+      },
+      "distance": {
+        "side": "under",
+        "modelProb": 0.5686
+      }
+    },
+    {
+      "gameId": "401936244",
+      "away": "Santos",
+      "home": "Riley",
+      "moneyline": {
+        "pick": "Luke Riley",
+        "modelProb": 0.6761,
+        "tier": "Lean",
+        "evPct": 23.03,
+        "price": -122
+      },
+      "method": {
+        "pick": "ko",
+        "modelProb": 0.4449
+      },
+      "distance": {
+        "side": "under",
+        "modelProb": 0.678
+      }
+    },
+    {
+      "gameId": "401933596",
+      "away": "Amosov",
+      "home": "Garry",
+      "moneyline": {
+        "pick": "Yaroslav Amosov",
+        "modelProb": 0.5259,
+        "tier": "Pass",
+        "evPct": 22.53,
+        "price": 133
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.518
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.518
+      }
+    },
+    {
+      "gameId": "401938020",
+      "away": "Adesanya",
+      "home": "Kopylov",
+      "moneyline": {
+        "pick": "Roman Kopylov",
+        "modelProb": 0.51,
+        "tier": "Pass",
+        "evPct": 23.42,
+        "price": 142
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.5151
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.5151
+      }
+    }
+  ]
+}
