@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-05",
+  "sport": "mma",
+  "generatedAt": "2026-12-06T19:03:42",
+  "moneyline": {
+    "w": 9,
+    "l": 5,
+    "p": 0,
+    "brier": 0.2139,
+    "bets": 4,
+    "units": 2.72,
+    "roi": 68.0,
+    "clv": null,
+    "beatClose": null,
+    "clvN": 0,
+    "clvSum": 0,
+    "beatN": 0,
+    "byFloor": {
+      "0.50": {
+        "w": 9,
+        "l": 5,
+        "brier": 0.2139
+      },
+      "0.55": {
+        "w": 6,
+        "l": 1,
+        "brier": 0.1782
+      },
+      "0.60": {
+        "w": 3,
+        "l": 1,
+        "brier": 0.1703
+      },
+      "0.65": {
+        "w": 3,
+        "l": 0,
+        "brier": 0.0991
+      },
+      "0.70": {
+        "w": 1,
+        "l": 0,
+        "brier": 0.0884
+      }
+    }
+  },
+  "method": {
+    "w": 5,
+    "l": 8,
+    "p": 0,
+    "brier": 0.2417,
+    "bets": 0,
+    "units": null,
+    "roi": null,
+    "clv": null,
+    "beatClose": null,
+    "clvN": 0,
+    "clvSum": 0,
+    "beatN": 0,
+    "byFloor": {
+      "0.50": {
+        "w": 5,
+        "l": 8,
+        "brier": 0.2651
+      },
+      "0.55": {
+        "w": 1,
+        "l": 3,
+        "brier": 0.2953
+      },
+      "0.60": {
+        "w": 0,
+        "l": 1,
+        "brier": 0.3651
+      }
+    }
+  },
+  "distance": {
+    "w": 6,
+    "l": 7,
+    "p": 0,
+    "brier": 0.2907,
+    "bets": 0,
+    "units": null,
+    "roi": null,
+    "clv": null,
+    "beatClose": null,
+    "clvN": 0,
+    "clvSum": 0,
+    "beatN": 0,
+    "byFloor": {
+      "0.50": {
+        "w": 6,
+        "l": 7,
+        "brier": 0.2907
+      },
+      "0.55": {
+        "w": 3,
+        "l": 4,
+        "brier": 0.3286
+      },
+      "0.60": {
+        "w": 2,
+        "l": 3,
+        "brier": 0.3618
+      },
+      "0.65": {
+        "w": 0,
+        "l": 3,
+        "brier": 0.5082
+      },
+      "0.70": {
+        "w": 0,
+        "l": 2,
+        "brier": 0.5324
+      }
+    }
+  },
+  "overall": {
+    "bets": 4,
+    "units": 2.72,
+    "roi": 68.0,
+    "clv": null,
+    "beatClose": null,
+    "clvN": 0,
+    "clvSum": 0,
+    "beatN": 0
+  },
+  "pending": 0,
+  "games": 14
+}
