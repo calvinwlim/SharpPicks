@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-12",
+  "sport": "mma",
+  "generatedAt": "2026-12-12T03:58:10",
+  "fights": [
+    {
+      "gameId": "401936140",
+      "away": "Concei\u00e7\u00e3o",
+      "home": "Rojas",
+      "moneyline": {
+        "pick": "Nilson Rojas",
+        "modelProb": 0.5662,
+        "tier": "Pass",
+        "evPct": null,
+        "price": null
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.539
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.539
+      }
+    },
+    {
+      "gameId": "401938971",
+      "away": "Hill",
+      "home": "Dyer",
+      "moneyline": {
+        "pick": "Shanelle Dyer",
+        "modelProb": 0.8328,
+        "tier": "Strong",
+        "evPct": 14.71,
+        "price": -265
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.5769
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.5769
+      }
+    },
+    {
+      "gameId": "401938970",
+      "away": "Yannis",
+      "home": "Wellmaker",
+      "moneyline": {
+        "pick": "Malcolm Wellmaker",
+        "modelProb": 0.6104,
+        "tier": "Lean",
+        "evPct": -0.81,
+        "price": -160
+      },
+      "method": {
+        "pick": "ko",
+        "modelProb": 0.4427
+      },
+      "distance": {
+        "side": "under",
+        "modelProb": 0.5991
+      }
+    },
+    {
+      "gameId": "401936998",
+      "away": "Cavalcanti",
+      "home": "Montague",
+      "moneyline": {
+        "pick": "Jacqueline Cavalcanti",
+        "modelProb": 0.6135,
+        "tier": "Lean",
+        "evPct": 50.31,
+        "price": 145
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.7187
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.7187
+      }
+    },
+    {
+      "gameId": "401930356",
+      "away": "Tafa",
+      "home": "Pasley",
+      "moneyline": {
+        "pick": "Junior Tafa",
+        "modelProb": 0.5183,
+        "tier": "Pass",
+        "evPct": null,
+        "price": null
+      },
+      "method": {
+        "pick": "ko",
+        "modelProb": 0.4919
+      },
+      "distance": {
+        "side": "under",
+        "modelProb": 0.6024
+      }
+    },
+    {
+      "gameId": "401937588",
+      "away": "Gutierrez",
+      "home": "Haddon",
+      "moneyline": {
+        "pick": "Cody Haddon",
+        "modelProb": 0.6523,
+        "tier": "Lean",
+        "evPct": -15.3,
+        "price": -335
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.6183
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.6183
+      }
+    },
+    {
+      "gameId": "401937587",
+      "away": "Padilla",
+      "home": "Hooper",
+      "moneyline": {
+        "pick": "Chris Padilla",
+        "modelProb": 0.6263,
+        "tier": "Lean",
+        "evPct": -1.99,
+        "price": -177
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.383
+      },
+      "distance": {
+        "side": "under",
+        "modelProb": 0.617
+      }
+    },
+    {
+      "gameId": "401936138",
+      "away": "Phillips",
+      "home": "Ewing",
+      "moneyline": {
+        "pick": "Ethyn Ewing",
+        "modelProb": 0.6799,
+        "tier": "Lean",
+        "evPct": -7.55,
+        "price": -278
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.6169
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.6169
+      }
+    },
+    {
+      "gameId": "401938150",
+      "away": "Ewert",
+      "home": "Pinas",
+      "moneyline": {
+        "pick": "Damian Pinas",
+        "modelProb": 0.5908,
+        "tier": "Pass",
+        "evPct": null,
+        "price": null
+      },
+      "method": {
+        "pick": "ko",
+        "modelProb": 0.7095
+      },
+      "distance": {
+        "side": "under",
+        "modelProb": 0.8105
+      }
+    },
+    {
+      "gameId": "401938585",
+      "away": "Green",
+      "home": "Gordon",
+      "moneyline": {
+        "pick": "King Green",
+        "modelProb": 0.6461,
+        "tier": "Lean",
+        "evPct": -6.67,
+        "price": -225
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.5165
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.5165
+      }
+    },
+    {
+      "gameId": "401913651",
+      "away": "Moreno",
+      "home": "Johnson",
+      "moneyline": {
+        "pick": "Brandon Moreno",
+        "modelProb": 0.6538,
+        "tier": "Lean",
+        "evPct": -6.8,
+        "price": -235
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.6796
+      },
+      "distance": {
+        "side": "over",
+        "modelProb": 0.6796
+      }
+    },
+    {
+      "gameId": "401928327",
+      "away": "Pavlovich",
+      "home": "Pereira",
+      "moneyline": {
+        "pick": "Sergei Pavlovich",
+        "modelProb": 0.6066,
+        "tier": "Lean",
+        "evPct": -4.68,
+        "price": -175
+      },
+      "method": {
+        "pick": "ko",
+        "modelProb": 0.5006
+      },
+      "distance": {
+        "side": "under",
+        "modelProb": 0.5399
+      }
+    },
+    {
+      "gameId": "401913649",
+      "away": "Oliveira",
+      "home": "Lopes",
+      "moneyline": {
+        "pick": "Diego Lopes",
+        "modelProb": 0.6282,
+        "tier": "Lean",
+        "evPct": 47.63,
+        "price": 135
+      },
+      "method": {
+        "pick": "dec",
+        "modelProb": 0.3668
+      },
+      "distance": {
+        "side": "under",
+        "modelProb": 0.6332
+      }
+    }
+  ]
+}
